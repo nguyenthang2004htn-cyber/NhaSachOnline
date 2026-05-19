@@ -1,0 +1,44 @@
+[
+  {
+    "ForeignKeyName": "FK_Sach_DanhMuc",
+    "ParentTable": "Sach",
+    "ParentColumn": "DanhMucID",
+    "ReferencedTable": "DanhMuc",
+    "ReferencedColumn": "DanhMucID"
+  },
+  {
+    "ForeignKeyName": "FK_Sach_TacGia",
+    "ParentTable": "Sach",
+    "ParentColumn": "TacGiaID",
+    "ReferencedTable": "TacGia",
+    "ReferencedColumn": "TacGiaID"
+  },
+  {
+    "ForeignKeyName": "FK_TaiKhoan_KhachHang",
+    "ParentTable": "TaiKhoan",
+    "ParentColumn": "KhachHangID",
+    "ReferencedTable": "KhachHang",
+    "ReferencedColumn": "KhachHangID"
+  },
+  {
+    "ForeignKeyName": "FK_DonHang_KhachHang",
+    "ParentTable": "DonHang",
+    "ParentColumn": "KhachHangID",
+    "ReferencedTable": "KhachHang",
+    "ReferencedColumn": "KhachHangID"
+  },
+  {
+    "ForeignKeyName": "FK_CTDH_Sach",
+    "ParentTable": "ChiTietDonHang",
+    "ParentColumn": "SachID",
+    "ReferencedTable": "Sach",
+    "ReferencedColumn": "SachID"
+  },
+  {
+    "ForeignKeyName": "FK_CTDH_DonHang",
+    "ParentTable": "ChiTietDonHang",
+    "ParentColumn": "DonHangID",
+    "ReferencedTable": "DonHang",
+    "ReferencedColumn": "DonHangID"
+  }
+]

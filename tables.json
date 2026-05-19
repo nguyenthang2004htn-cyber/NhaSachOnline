@@ -1,0 +1,32 @@
+[
+  {
+    "TABLE_NAME": "NguoiDung"
+  },
+  {
+    "TABLE_NAME": "TheLoai"
+  },
+  {
+    "TABLE_NAME": "DanhMuc"
+  },
+  {
+    "TABLE_NAME": "TacGia"
+  },
+  {
+    "TABLE_NAME": "KhachHang"
+  },
+  {
+    "TABLE_NAME": "TaiKhoan"
+  },
+  {
+    "TABLE_NAME": "Sach"
+  },
+  {
+    "TABLE_NAME": "sysdiagrams"
+  },
+  {
+    "TABLE_NAME": "DonHang"
+  },
+  {
+    "TABLE_NAME": "ChiTietDonHang"
+  }
+]
